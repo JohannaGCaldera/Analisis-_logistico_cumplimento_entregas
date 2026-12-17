@@ -41,15 +41,18 @@ Antes de calcular métricas de negocio, se ejecutó una auditoría técnica sobr
 ## Dashboard Interactivo en Power BI
 
 Página 1: Visión General y Estacionalidad (2025 vs. 2026)
+![Visión General y Estacionalidad (2025 vs. 2026)](powerbi/1.png)
 
 Página 2: Diagnostico Retraso
+![Diagnostico Retraso](powerbi/2.png)
 
 Página 3: Rotación de Inventario
-
+![Rotación de Inventario](powerbi/3.png)
+![Rotación de Inventario](powerbi/4.png)
 
 ## Stack Tecnológico
 
 
-Base de Datos y Consultas: MySQL / SQL (Vistas, CTEs, Funciones de ventana: RANK(), suma acumulada SUM() OVER(), agregación condicional).
+Base de Datos y Consultas: MySQL / SQL (Vistas, CTEs,Suma acumulada SUM(), agregación condicional CASE()).
 
-Visualización de Datos: Power BI Desktop (Navegadores interactivos de marcadores, tarjetas personalizada
+Visualización de Datos: Power BI Desktop (Navegadores interactivos de marcadores, tarjetas personalizadas)
